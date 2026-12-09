@@ -1,0 +1,2043 @@
+@prefix : <http://www.semanticweb.org/aswat/ontologies/2025/0/untitled-ontology-16/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/aswat/ontologies/2025/0/untitled-ontology-16/> .
+
+<http://www.semanticweb.org/aswat/ontologies/2025/0/untitled-ontology-16> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.amrita.edu/ontologies/fss.owl#basedOn
+<http://www.amrita.edu/ontologies/fss.owl#basedOn> rdf:type owl:ObjectProperty ;
+                                                   rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FinancialManagement> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#carriesRiskof
+<http://www.amrita.edu/ontologies/fss.owl#carriesRiskof> rdf:type owl:ObjectProperty ,
+                                                                  owl:AsymmetricProperty ;
+                                                         rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                         rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#compliesWith
+<http://www.amrita.edu/ontologies/fss.owl#compliesWith> rdf:type owl:ObjectProperty ,
+                                                                 owl:AsymmetricProperty ;
+                                                        rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                        rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FoodStandards&Regulation> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#dependsOn
+<http://www.amrita.edu/ontologies/fss.owl#dependsOn> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#guidedBy
+<http://www.amrita.edu/ontologies/fss.owl#guidedBy> rdf:type owl:ObjectProperty ,
+                                                             owl:AsymmetricProperty ;
+                                                    rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                    rdfs:range <http://www.amrita.edu/ontologies/fss.owl#MenuPlanning> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasAttribute
+<http://www.amrita.edu/ontologies/fss.owl#hasAttribute> rdf:type owl:ObjectProperty ;
+                                                        rdfs:range <http://www.amrita.edu/ontologies/fss.owl#Quantity> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasEquipmentType
+<http://www.amrita.edu/ontologies/fss.owl#hasEquipmentType> rdf:type owl:ObjectProperty ;
+                                                            rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                            rdfs:range <http://www.amrita.edu/ontologies/fss.owl#EquipmentType> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasMaintainence
+<http://www.amrita.edu/ontologies/fss.owl#hasMaintainence> rdf:type owl:ObjectProperty ;
+                                                           rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                           rdfs:range <http://www.amrita.edu/ontologies/fss.owl#Maintanence> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasMethods
+<http://www.amrita.edu/ontologies/fss.owl#hasMethods> rdf:type owl:ObjectProperty ,
+                                                               owl:AsymmetricProperty ;
+                                                      rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#WasteManagement> ;
+                                                      rdfs:range <http://www.amrita.edu/ontologies/fss.owl#Method> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasModeofOperation
+<http://www.amrita.edu/ontologies/fss.owl#hasModeofOperation> rdf:type owl:ObjectProperty ;
+                                                              rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                              rdfs:range <http://www.amrita.edu/ontologies/fss.owl#ModeofOperation> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#hasOrderofUse
+<http://www.amrita.edu/ontologies/fss.owl#hasOrderofUse> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#Equipments> ,
+                                                                     <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                         rdfs:range <http://www.amrita.edu/ontologies/fss.owl#OrderofUse> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#impacts
+<http://www.amrita.edu/ontologies/fss.owl#impacts> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#improves
+<http://www.amrita.edu/ontologies/fss.owl#improves> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#involves
+<http://www.amrita.edu/ontologies/fss.owl#involves> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#isNeededby
+<http://www.amrita.edu/ontologies/fss.owl#isNeededby> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#isOutcomeOf
+<http://www.amrita.edu/ontologies/fss.owl#isOutcomeOf> rdf:type owl:ObjectProperty ;
+                                                       rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ,
+                                                                   <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                       rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ,
+                                                                  <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#keepRecordof
+<http://www.amrita.edu/ontologies/fss.owl#keepRecordof> rdf:type owl:ObjectProperty ;
+                                                        rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#leavesTraceIn
+<http://www.amrita.edu/ontologies/fss.owl#leavesTraceIn> rdf:type owl:ObjectProperty ,
+                                                                  owl:AsymmetricProperty ;
+                                                         rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                         rdfs:range <http://www.amrita.edu/ontologies/fss.owl#StorageFacility> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#memberOf
+<http://www.amrita.edu/ontologies/fss.owl#memberOf> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#mitigates
+<http://www.amrita.edu/ontologies/fss.owl#mitigates> rdf:type owl:ObjectProperty ,
+                                                              owl:AsymmetricProperty ;
+                                                     rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                     rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#necessitates
+<http://www.amrita.edu/ontologies/fss.owl#necessitates> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#operatesAs
+<http://www.amrita.edu/ontologies/fss.owl#operatesAs> rdf:type owl:ObjectProperty ,
+                                                               owl:SymmetricProperty ;
+                                                      rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                      rdfs:range <http://www.amrita.edu/ontologies/fss.owl#FoodService> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#originateFrom
+<http://www.amrita.edu/ontologies/fss.owl#originateFrom> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#partOf
+<http://www.amrita.edu/ontologies/fss.owl#partOf> rdf:type owl:ObjectProperty ,
+                                                           owl:SymmetricProperty ;
+                                                  rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                  rdfs:range <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#regulates
+<http://www.amrita.edu/ontologies/fss.owl#regulates> rdf:type owl:ObjectProperty .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#resultsIn
+<http://www.amrita.edu/ontologies/fss.owl#resultsIn> rdf:type owl:ObjectProperty ;
+                                                     rdfs:domain <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.amrita.edu/ontologies/fss.owl#ABCAnalysis
+<http://www.amrita.edu/ontologies/fss.owl#ABCAnalysis> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                       rdfs:comment "Categorizes items by value and usage (A=high value, C=low value)." ;
+                                                       rdfs:label "ABC Analysis" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#AlaCarte
+<http://www.amrita.edu/ontologies/fss.owl#AlaCarte> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                    rdfs:comment "“A la carte” is a French term that translates to “on the card'. Represents a menu type where each dish is priced and ordered separately." ;
+                                                    rdfs:label "À la Carte" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Appearance
+<http://www.amrita.edu/ontologies/fss.owl#Appearance> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Aroma
+<http://www.amrita.edu/ontologies/fss.owl#Aroma> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#AutomaticChapathiMaker
+<http://www.amrita.edu/ontologies/fss.owl#AutomaticChapathiMaker> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                  rdfs:label "Automatic Chapathi Maker" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#AutomaticCommercialVadaMakingMachine
+<http://www.amrita.edu/ontologies/fss.owl#AutomaticCommercialVadaMakingMachine> rdf:type owl:Class ;
+                                                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                                rdfs:label "Automatic Commercial Vada Making Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#AutomaticDosaMakingMachine
+<http://www.amrita.edu/ontologies/fss.owl#AutomaticDosaMakingMachine> rdf:type owl:Class ;
+                                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                      rdfs:label "Automatic Dosa Making Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BainMarie
+<http://www.amrita.edu/ontologies/fss.owl#BainMarie> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ,
+                                                                     <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                     rdfs:comment "A Bain Marie, also known as a water bath, operates by using indirect heat (hot water or steam) to keep food warm without overcooking or drying it out." ;
+                                                     rdfs:label "Bain Marie" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BakePan
+<http://www.amrita.edu/ontologies/fss.owl#BakePan> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Baking
+<http://www.amrita.edu/ontologies/fss.owl#Baking> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BanquetService
+<http://www.amrita.edu/ontologies/fss.owl#BanquetService> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SpecialOccasions> ;
+                                                          rdfs:label "Banquet Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BatchCookingMethod
+<http://www.amrita.edu/ontologies/fss.owl#BatchCookingMethod> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                              rdfs:comment "Prepares food in set quantities to optimize labor and reduce waste." ;
+                                                              rdfs:label "Batch Cooking Method" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Biodegradable
+<http://www.amrita.edu/ontologies/fss.owl#Biodegradable> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> ;
+                                                         rdfs:comment "Biodegradable waste includes items that break down naturally, like vegetable peels, leftover food, and paper napkins." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Biological
+<http://www.amrita.edu/ontologies/fss.owl#Biological> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> ;
+                                                      rdfs:comment "Biological contaminants include bacteria, viruses, or parasites that can cause food-related diseases if not handled properly." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Blanching
+<http://www.amrita.edu/ontologies/fss.owl#Blanching> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BlanketOrderPurchase
+<http://www.amrita.edu/ontologies/fss.owl#BlanketOrderPurchase> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                                rdfs:comment "An agreement that is being placed to provide a specific quantity of listed materials for a period, at an agreed price." ;
+                                                                rdfs:label "Blanket Order Purchase" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Boiling
+<http://www.amrita.edu/ontologies/fss.owl#Boiling> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BoxGrater
+<http://www.amrita.edu/ontologies/fss.owl#BoxGrater> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                     rdfs:label "Box Grater" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Braiser
+<http://www.amrita.edu/ontologies/fss.owl#Braiser> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                   rdfs:comment "A heavy, lidded pan used for braising (slow-cooking food in a small amount of liquid)." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Braising
+<http://www.amrita.edu/ontologies/fss.owl#Braising> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Combination> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BreadKnife
+<http://www.amrita.edu/ontologies/fss.owl#BreadKnife> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knives> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BuffetKitchen
+<http://www.amrita.edu/ontologies/fss.owl#BuffetKitchen> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                         rdfs:comment "Represents a self-service delivery method where customers serve themselves from displayed food items." ;
+                                                         rdfs:label "Buffet Kitchen" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BuffetService
+<http://www.amrita.edu/ontologies/fss.owl#BuffetService> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SelfService> ;
+                                                         rdfs:label "Buffet Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#BulkDelivery
+<http://www.amrita.edu/ontologies/fss.owl#BulkDelivery> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                        rdfs:comment "Represents a mass meal distribution system where food is prepared in large quantities and delivered in bulk containers to the point of service." ;
+                                                        rdfs:label "Bulk Delivery" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CafeteriaService
+<http://www.amrita.edu/ontologies/fss.owl#CafeteriaService> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SelfService> ;
+                                                            rdfs:label "Cafeteria Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CanOpener
+<http://www.amrita.edu/ontologies/fss.owl#CanOpener> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                     rdfs:label "Can Opener" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding
+<http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#StaffTraining> ;
+                                                            rdfs:comment "represents initiatives and programs aimed at enhancing employees’ professional competence and organizational contribution. It includes areas in which staff can be trained to improve technical skills, management abilities, and overall job performance, thereby promoting professional growth and institutional efficiency." ;
+                                                            rdfs:label "Capacity Building" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cartons
+<http://www.amrita.edu/ontologies/fss.owl#Cartons> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ChafingDish
+<http://www.amrita.edu/ontologies/fss.owl#ChafingDish> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                       rdfs:comment "A portable, heat-retaining serving vessel used to keep cooked food warm during service or buffet operations." ;
+                                                       rdfs:label "Chafing Dish" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Characteristics
+<http://www.amrita.edu/ontologies/fss.owl#Characteristics> rdf:type owl:Class .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Chemical
+<http://www.amrita.edu/ontologies/fss.owl#Chemical> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> ;
+                                                    rdfs:comment """Chemical Contaminants can come from pesticides, cleaning agents, or food
+additives.""" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ChickenBone
+<http://www.amrita.edu/ontologies/fss.owl#ChickenBone> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ChickenFeet
+<http://www.amrita.edu/ontologies/fss.owl#ChickenFeet> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ChinaCap
+<http://www.amrita.edu/ontologies/fss.owl#ChinaCap> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                    rdfs:label "China Cap" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cleaning
+<http://www.amrita.edu/ontologies/fss.owl#Cleaning> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CoconutShell
+<http://www.amrita.edu/ontologies/fss.owl#CoconutShell> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ColdRoom
+<http://www.amrita.edu/ontologies/fss.owl#ColdRoom> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                    rdfs:comment "a temperature-controlled storage facility designed to preserve perishable food items." ;
+                                                    rdfs:label "Cold Room" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ColdStorage
+<http://www.amrita.edu/ontologies/fss.owl#ColdStorage> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#StorageFacility> ;
+                                                       rdfs:comment "Represents temperature-controlled storage areas used to preserve perishable foods such as dairy, meat, fruits, and vegetables." ;
+                                                       rdfs:label "Cold Storage" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Combination
+<http://www.amrita.edu/ontologies/fss.owl#Combination> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Production> ;
+                                                       rdfs:comment "It refers to the production technique that involves both Dry heat and Moist heat for preparation of the food." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CombinationMenu
+<http://www.amrita.edu/ontologies/fss.owl#CombinationMenu> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                           rdfs:comment "Represents a type of menu that includes a combination of 2 or more menu types." ;
+                                                           rdfs:label "Combination Menu" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialAutomaticBreadSlicer
+<http://www.amrita.edu/ontologies/fss.owl#CommercialAutomaticBreadSlicer> rdf:type owl:Class ;
+                                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                          rdfs:label "Commercial Automatic Bread Slicer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialCoconutScraper
+<http://www.amrita.edu/ontologies/fss.owl#CommercialCoconutScraper> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                    rdfs:label "Commercial Coconut Scraper" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialCookingRange
+<http://www.amrita.edu/ontologies/fss.owl#CommercialCookingRange> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                  rdfs:label "Commercial Cooking Range" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialCookingRangeThermometer
+<http://www.amrita.edu/ontologies/fss.owl#CommercialCookingRangeThermometer> rdf:type owl:Class ;
+                                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                             rdfs:label "Commercial Cooking Range Thermometer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialDishwasher
+<http://www.amrita.edu/ontologies/fss.owl#CommercialDishwasher> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                rdfs:label "Commercial Dishwasher" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialFoodWarmer
+<http://www.amrita.edu/ontologies/fss.owl#CommercialFoodWarmer> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                rdfs:label "Commercial Food Warmer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialHoodKitchenChimney
+<http://www.amrita.edu/ontologies/fss.owl#CommercialHoodKitchenChimney> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                        rdfs:label "Commercial Hood Kitchen Chimney" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialIdiyappamMachine
+<http://www.amrita.edu/ontologies/fss.owl#CommercialIdiyappamMachine> rdf:type owl:Class ;
+                                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                      rdfs:label "Commercial Idiyappam Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialIdliSteamer
+<http://www.amrita.edu/ontologies/fss.owl#CommercialIdliSteamer> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                 rdfs:label "Commercial Idli Steamer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialJuiceDispenser
+<http://www.amrita.edu/ontologies/fss.owl#CommercialJuiceDispenser> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                    rdfs:label "Commercial Juice Dispenser" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialJuicer
+<http://www.amrita.edu/ontologies/fss.owl#CommercialJuicer> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                            rdfs:label "Commercial Juicer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialKitchenMasalaTrolley
+<http://www.amrita.edu/ontologies/fss.owl#CommercialKitchenMasalaTrolley> rdf:type owl:Class ;
+                                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                          rdfs:label "Commercial Kitchen Masala Trolley" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialKitchenTrolley
+<http://www.amrita.edu/ontologies/fss.owl#CommercialKitchenTrolley> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                    rdfs:label "Commercial Kitchen Trolley" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialOTGOven
+<http://www.amrita.edu/ontologies/fss.owl#CommercialOTGOven> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                             rdfs:label "Commercial OTG Oven" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialPotatoPeeler
+<http://www.amrita.edu/ontologies/fss.owl#CommercialPotatoPeeler> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                  rdfs:label "Commercial Potato Peeler" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialRefrigeratedDisplayCases
+<http://www.amrita.edu/ontologies/fss.owl#CommercialRefrigeratedDisplayCases> rdf:type owl:Class ;
+                                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                              rdfs:label "Commercial Refrigerated Display Cases" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialTeaCoffeeVendingMachine
+<http://www.amrita.edu/ontologies/fss.owl#CommercialTeaCoffeeVendingMachine> rdf:type owl:Class ;
+                                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                             rdfs:label "Commercial Tea Coffee Vending Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialWaterDispenser
+<http://www.amrita.edu/ontologies/fss.owl#CommercialWaterDispenser> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                    rdfs:label "Commercial Water Dispenser" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CommercialWetGrinderMachine
+<http://www.amrita.edu/ontologies/fss.owl#CommercialWetGrinderMachine> rdf:type owl:Class ;
+                                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                       rdfs:label "Commercial Wet Grinder Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Composting
+<http://www.amrita.edu/ontologies/fss.owl#Composting> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Method> ;
+                                                      rdfs:comment "Composting is a natural process that turns biodegradable and organic waste into nutrient-rich soil, making it a great, eco-friendly option." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ContaminatedEquipment
+<http://www.amrita.edu/ontologies/fss.owl#ContaminatedEquipment> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> ;
+                                                                 rdfs:label "Contaminated Equipment" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Contract
+<http://www.amrita.edu/ontologies/fss.owl#Contract> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                    rdfs:comment "Food production system operates with the help of a contract between the customer and the food service provider." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ContractCatering
+<http://www.amrita.edu/ontologies/fss.owl#ContractCatering> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                            rdfs:comment "An operated food service system where an external agency manages meal production and distribution based on an institutional contract." ;
+                                                            rdfs:label "Contract Catering" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ContractPurchasing
+<http://www.amrita.edu/ontologies/fss.owl#ContractPurchasing> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                              rdfs:comment "The technique being used here is assisting the buyer and the supplier, to analyse the repeatedly used materials and improve the reordering patterns with minimal cost." ;
+                                                              rdfs:label "Contract Purchasing" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ContractedScheduled
+<http://www.amrita.edu/ontologies/fss.owl#ContractedScheduled> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                               rdfs:comment "Involves meals delivered at predetermined times through external or internal contracts (e.g., meal suppliers to hospitals or schools)." ;
+                                                               rdfs:label "Contracted Scheduled" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Convenience
+<http://www.amrita.edu/ontologies/fss.owl#Convenience> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                       rdfs:comment "The usage of pre-prepared or pre-portioned food and ingredients from the markets." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Conventional
+<http://www.amrita.edu/ontologies/fss.owl#Conventional> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                        rdfs:comment "The processing from raw materials to the final product happens within the food service establishment." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ConvothermOven
+<http://www.amrita.edu/ontologies/fss.owl#ConvothermOven> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                          rdfs:label "Convotherm Oven" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CookChillSystem
+<http://www.amrita.edu/ontologies/fss.owl#CookChillSystem> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                           rdfs:comment "Conventional cooking within a central production unit followed by distribution of foods. This portioned food is then being chilled and stored for use when required." ;
+                                                           rdfs:label "Cook Chill System" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CookFreeze
+<http://www.amrita.edu/ontologies/fss.owl#CookFreeze> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                      rdfs:comment "The production of foods for an instant quick freezing (IQF) Technology as large amounts of food items can be prepared and stored for longer time as it can retain the nutritional and other qualities." ;
+                                                      rdfs:label "Cook Freeze" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cooking
+<http://www.amrita.edu/ontologies/fss.owl#Cooking> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#OrderofUse> ;
+                                                   rdfs:comment "Used during cooking processes such as boiling, baking, or frying." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CookingDefect
+<http://www.amrita.edu/ontologies/fss.owl#CookingDefect> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> ;
+                                                         rdfs:label "Cooking Defect" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cooling
+<http://www.amrita.edu/ontologies/fss.owl#Cooling> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Corer
+<http://www.amrita.edu/ontologies/fss.owl#Corer> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CounterService
+<http://www.amrita.edu/ontologies/fss.owl#CounterService> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SelfService> ;
+                                                          rdfs:label "Counter Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CrockPot
+<http://www.amrita.edu/ontologies/fss.owl#CrockPot> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                    rdfs:label "Crock Pot" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CryogenicChill
+<http://www.amrita.edu/ontologies/fss.owl#CryogenicChill> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                          rdfs:comment "Cryogenic gases like nitrogen and carbon dioxide are used to create an inert atmosphere around the food product as well as produce low temperature when formed as a refrigerant." ;
+                                                          rdfs:label "Cryogenic Chill" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cups
+<http://www.amrita.edu/ontologies/fss.owl#Cups> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cutting
+<http://www.amrita.edu/ontologies/fss.owl#Cutting> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#CuttingBoard
+<http://www.amrita.edu/ontologies/fss.owl#CuttingBoard> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Cyclic
+<http://www.amrita.edu/ontologies/fss.owl#Cyclic> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                  rdfs:comment "A planned set of menus that repeat in a defined cycle (weekly, fortnightly, monthly)." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DailyMaintanence
+<http://www.amrita.edu/ontologies/fss.owl#DailyMaintanence> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Maintanence> ;
+                                                            rdfs:comment "Basic cleaning, inspection, and lubrication performed every day after use." ;
+                                                            rdfs:label "Daily Maintanence" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Departments
+<http://www.amrita.edu/ontologies/fss.owl#Departments> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement> ;
+                                                       rdfs:comment "The organizational divisions within an institutional food service unit that oversee administrative, infrastructural, and logistical operations." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DessertSpoon
+<http://www.amrita.edu/ontologies/fss.owl#DessertSpoon> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Dessertfork
+<http://www.amrita.edu/ontologies/fss.owl#Dessertfork> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DirectDelivery
+<http://www.amrita.edu/ontologies/fss.owl#DirectDelivery> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                          rdfs:comment "The method of involving the practice of buying the food or beverages from the supplier itself." ;
+                                                          rdfs:label "Direct Delivery" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Disposable
+<http://www.amrita.edu/ontologies/fss.owl#Disposable> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DoubleJacketedSteamBoiler
+<http://www.amrita.edu/ontologies/fss.owl#DoubleJacketedSteamBoiler> rdf:type owl:Class ;
+                                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                     rdfs:label "Double Jacketed Steam Boiler" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DoubleJacketedSteamingKettle
+<http://www.amrita.edu/ontologies/fss.owl#DoubleJacketedSteamingKettle> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                        rdfs:label "Double Jacketed Steaming Kettle" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DoughPreparation
+<http://www.amrita.edu/ontologies/fss.owl#DoughPreparation> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> ;
+                                                            rdfs:label "Dough Preparation" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Doughkneader
+<http://www.amrita.edu/ontologies/fss.owl#Doughkneader> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                        rdfs:label "Dough Kneader" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DryHeat
+<http://www.amrita.edu/ontologies/fss.owl#DryHeat> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Production> ;
+                                                   rdfs:comment "Cooking methods that apply heat without water or steam as the primary medium. Dry heat techniques, such as roasting, grilling, baking, and toasting, rely on air, fat, or direct contact with hot surfaces to transfer heat, producing characteristic flavors, textures, and browning reactions." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DryStorage
+<http://www.amrita.edu/ontologies/fss.owl#DryStorage> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#StorageFacility> ;
+                                                      rdfs:label "Dry Storage" ,
+                                                                 "Refers to ambient storage for non-perishable items like grains, pulses, canned goods, and spices." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#DuJour
+<http://www.amrita.edu/ontologies/fss.owl#DuJour> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                  rdfs:comment "Refers to daily changing menus based on seasonal or available ingredients." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EOQMethod
+<http://www.amrita.edu/ontologies/fss.owl#EOQMethod> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                     rdfs:comment "Optimizes order quantity to balance ordering costs and holding costs." ;
+                                                     rdfs:label "EOQ Method" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EffluentTreatment
+<http://www.amrita.edu/ontologies/fss.owl#EffluentTreatment> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Method> ;
+                                                             rdfs:comment "Effluent treatment is used for liquid waste, especially in large kitchens, where wastewater is cleaned before being released into the environment." ;
+                                                             rdfs:label "Effluent Treatment" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EggSeparator
+<http://www.amrita.edu/ontologies/fss.owl#EggSeparator> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EggShell
+<http://www.amrita.edu/ontologies/fss.owl#EggShell> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EggSpoon
+<http://www.amrita.edu/ontologies/fss.owl#EggSpoon> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ElectricPuttuMakerMachine
+<http://www.amrita.edu/ontologies/fss.owl#ElectricPuttuMakerMachine> rdf:type owl:Class ;
+                                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                     rdfs:label "Electric Puttu Maker Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ElectronicPlatformWeighingScale
+<http://www.amrita.edu/ontologies/fss.owl#ElectronicPlatformWeighingScale> rdf:type owl:Class ;
+                                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                           rdfs:label "Electronic Platform Weighing Scale" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Environment
+<http://www.amrita.edu/ontologies/fss.owl#Environment> rdf:type owl:Class .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#EquipmentType
+<http://www.amrita.edu/ontologies/fss.owl#EquipmentType> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                         rdfs:comment "The categorization of kitchen and service equipment based on their function, size, capacity, durability." ;
+                                                         rdfs:label "Equipment Type" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Equipments
+<http://www.amrita.edu/ontologies/fss.owl#Equipments> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                      rdfs:comment "The term equipment discusses all the machinery, utensils, and furniture that can be utilised for the service, preparation, and storage of food." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FIFO
+<http://www.amrita.edu/ontologies/fss.owl#FIFO> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                rdfs:comment "First-In First-Out (FIFO) is a method that uses oldest stock first to reduce spoilage. Critical for perishable food items." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Facilities
+<http://www.amrita.edu/ontologies/fss.owl#Facilities> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Fermenting
+<http://www.amrita.edu/ontologies/fss.owl#Fermenting> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Finance
+<http://www.amrita.edu/ontologies/fss.owl#Finance> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FinancialManagement
+<http://www.amrita.edu/ontologies/fss.owl#FinancialManagement> rdf:type owl:Class ;
+                                                               rdfs:comment "Financial Management represents the systematic process of planning, organizing, directing, and controlling financial activities within an institutional food service establishment." ;
+                                                               rdfs:label "Financial Management" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FishBones
+<http://www.amrita.edu/ontologies/fss.owl#FishBones> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FishFork
+<http://www.amrita.edu/ontologies/fss.owl#FishFork> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FishKnife
+<http://www.amrita.edu/ontologies/fss.owl#FishKnife> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knives> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FishSpoon
+<http://www.amrita.edu/ontologies/fss.owl#FishSpoon> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FishskinWaste
+<http://www.amrita.edu/ontologies/fss.owl#FishskinWaste> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Flavour
+<http://www.amrita.edu/ontologies/fss.owl#Flavour> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FlourSifter
+<http://www.amrita.edu/ontologies/fss.owl#FlourSifter> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodContaminants
+<http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodSafety> ;
+                                                            rdfs:comment "A major concern for food safety. There are mainly three types of food contamination, that is further classified as physical, chemical, and biological." ;
+                                                            rdfs:label "Food Contaminants" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodDelivery
+<http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                        rdfs:comment "The final stage of the institutional food service cycle, bridging food production and service to the consumer." ;
+                                                        rdfs:label "Food Delivery" ;
+                                                        rdfs:seeAlso "https://dbpedia.org/page/Food_delivery" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodHandler
+<http://www.amrita.edu/ontologies/fss.owl#FoodHandler> rdf:type owl:Class ;
+                                                       rdfs:subClassOf :Employee ;
+                                                       rdfs:label "Food Handler" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodManagement
+<http://www.amrita.edu/ontologies/fss.owl#FoodManagement> rdf:type owl:Class ;
+                                                          rdfs:comment "The planning, preparation, and handling of production, storage, and material procurement. This is the most crucial operation in a food service as it impacts the overall quality of the service." ;
+                                                          rdfs:label "Food Management" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodProduction
+<http://www.amrita.edu/ontologies/fss.owl#FoodProduction> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                          rdfs:comment """The preparation of a large scale of items ranging from appetisers to beverages, where for each dish, a certain skill is needed along with the
+knowledge of different methods of processing.""" ;
+                                                          rdfs:label "Food Production" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodProductionTechnique
+<http://www.amrita.edu/ontologies/fss.owl#FoodProductionTechnique> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                                   rdfs:label "Food Production Technique" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodPurchase
+<http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                        rdfs:label "Food Purchase" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodSafety
+<http://www.amrita.edu/ontologies/fss.owl#FoodSafety> rdf:type owl:Class ;
+                                                      rdfs:comment """Food safety includes the identification of potential hazards within the food
+service institution, which, if left unnoticed, could lead to a foodborne illness.""" ;
+                                                      rdfs:label "Food Safety" ;
+                                                      rdfs:seeAlso "https://dbpedia.org/page/Food_safety" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodService
+<http://www.amrita.edu/ontologies/fss.owl#FoodService> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                       rdfs:comment "The mode and method by which prepared food is delivered and served to consumers in an institutional setting." ;
+                                                       rdfs:label "Food Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodproductionType
+<http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodProduction> ;
+                                                              rdfs:comment "The various systems of food production as food can be produced in number of ways in a specified quantity considering the policy, size and type of institution." ;
+                                                              rdfs:label "Food Production Type" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Fork
+<http://www.amrita.edu/ontologies/fss.owl#Fork> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FormalBuying
+<http://www.amrita.edu/ontologies/fss.owl#FormalBuying> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                        rdfs:comment "The quotations are accepted only after the written specifications from the buyer are met by the supplier." ;
+                                                        rdfs:label "Formal Buying" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FruitFork
+<http://www.amrita.edu/ontologies/fss.owl#FruitFork> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FruitKnife
+<http://www.amrita.edu/ontologies/fss.owl#FruitKnife> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knives> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FruitPeel
+<http://www.amrita.edu/ontologies/fss.owl#FruitPeel> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Frying
+<http://www.amrita.edu/ontologies/fss.owl#Frying> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FryingPan
+<http://www.amrita.edu/ontologies/fss.owl#FryingPan> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                     rdfs:label "Frying Pan" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Functional
+<http://www.amrita.edu/ontologies/fss.owl#Functional> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#GarlicPress
+<http://www.amrita.edu/ontologies/fss.owl#GarlicPress> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#GlassContainers
+<http://www.amrita.edu/ontologies/fss.owl#GlassContainers> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#GrabandGoCounters
+<http://www.amrita.edu/ontologies/fss.owl#GrabandGoCounters> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                             rdfs:comment "Refers to ready-to-eat meals packaged for quick purchase and minimal service interaction." ;
+                                                             rdfs:label "Grab and Go Counters" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Grading
+<http://www.amrita.edu/ontologies/fss.owl#Grading> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Grilling
+<http://www.amrita.edu/ontologies/fss.owl#Grilling> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Grinding
+<http://www.amrita.edu/ontologies/fss.owl#Grinding> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#HR
+<http://www.amrita.edu/ontologies/fss.owl#HR> rdf:type owl:Class ;
+                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Departments> ;
+                                              rdfs:comment "oversee recruitment, selection, scheduling, and welfare of employees. It ensures compliance with labor regulations and promotes a safe, equitable working environment." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#HeavyDuty
+<http://www.amrita.edu/ontologies/fss.owl#HeavyDuty> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#EquipmentType> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#HybridDelivery
+<http://www.amrita.edu/ontologies/fss.owl#HybridDelivery> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                          rdfs:comment "A combination of two or more delivery styles (e.g., part buffet, part pre-plated)." ;
+                                                          rdfs:label "Hybrid Delivery" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#HybridPoweredOperation
+<http://www.amrita.edu/ontologies/fss.owl#HybridPoweredOperation> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#ModeofOperation> ;
+                                                                  rdfs:comment "Equipment operating on a combination of sources such as electricity and gas." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Hygiene
+<http://www.amrita.edu/ontologies/fss.owl#Hygiene> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> ;
+                                                   rdfs:comment "The sanitation and cleanliness practices of both personnel and the food service environment." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IceCreamSpoon
+<http://www.amrita.edu/ontologies/fss.owl#IceCreamSpoon> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Incineration
+<http://www.amrita.edu/ontologies/fss.owl#Incineration> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Method> ;
+                                                        rdfs:comment "Incineration involves burning waste at high temperatures, which reduces its volume, but it must be carefully managed to avoid air pollution." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialChilliCuttingMachine
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialChilliCuttingMachine> rdf:type owl:Class ;
+                                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                          rdfs:label "Industrial Chilli Cutting Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialGarlicCuttingMachine
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialGarlicCuttingMachine> rdf:type owl:Class ;
+                                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                          rdfs:label "Industrial Garlic Cutting Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialMixerGrinder
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialMixerGrinder> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                  rdfs:label "Industrial Mixer Grinder" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialNoodlesDryerMachine
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialNoodlesDryerMachine> rdf:type owl:Class ;
+                                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                         rdfs:label "Industrial Noodles Dryer Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialNoodlesSteamerMachine
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialNoodlesSteamerMachine> rdf:type owl:Class ;
+                                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                           rdfs:label "Industrial Noodles Steamer Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialOnionCuttingMachine
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialOnionCuttingMachine> rdf:type owl:Class ;
+                                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                         rdfs:label "Industrial Onion Cutting Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialPastaExtruder
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialPastaExtruder> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                   rdfs:label "Industrial Pasta Extruder" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialRefrigerators
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialRefrigerators> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                   rdfs:label "Industrial Refrigerators" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IndustrialTopOpendoorDeepFreezer
+<http://www.amrita.edu/ontologies/fss.owl#IndustrialTopOpendoorDeepFreezer> rdf:type owl:Class ;
+                                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                            rdfs:label "Industrial Top Open Door Deep Freezer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Information
+<http://www.amrita.edu/ontologies/fss.owl#Information> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knowledge> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Infrastructure
+<http://www.amrita.edu/ontologies/fss.owl#Infrastructure> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Departments> ;
+                                                          rdfs:comment "To manage the physical and technical facilities that support food service operations, such as kitchen layout, utilities, and maintenance, ensuring functionality and safety." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Inorganic
+<http://www.amrita.edu/ontologies/fss.owl#Inorganic> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> ;
+                                                     rdfs:comment "Inorganic can be from non-living material sources such as glass, plastics, and metals." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#InventoryManagement
+<http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                               rdfs:comment "The process of managing the stocks delicately, considering the sales and prices. Managing the stocks efficiently will help in proper menu planning, cost control, regular flow of purchases, and smooth food production" ;
+                                                               rdfs:label "Inventory Management" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#InventoryTurnoverRatio
+<http://www.amrita.edu/ontologies/fss.owl#InventoryTurnoverRatio> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                                  rdfs:comment "Measures how quickly inventory is used which is useful for defining stock utilization." ;
+                                                                  rdfs:label "Inventory Turnover Ratio" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#IronSkillet
+<http://www.amrita.edu/ontologies/fss.owl#IronSkillet> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Just-in-TimeInventoryMethod
+<http://www.amrita.edu/ontologies/fss.owl#Just-in-TimeInventoryMethod> rdf:type owl:Class ;
+                                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                                       rdfs:comment "A dynamic inventory approach where stock is replenished exactly when needed, minimizing holding costs." ;
+                                                                       rdfs:label "Just-in-Time Inventory Method" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#JuteBags
+<http://www.amrita.edu/ontologies/fss.owl#JuteBags> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials
+<http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> rdf:type owl:Class ;
+                                                             rdfs:comment "The basic tools and utensils essential for food preparation, cooking, serving, and portion control in institutional food services. Kitchen essentials ensure efficiency, hygiene, and standardization in daily culinary operations." ;
+                                                             rdfs:label "Kitchen Essentials" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#KitchenJars
+<http://www.amrita.edu/ontologies/fss.owl#KitchenJars> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Knives
+<http://www.amrita.edu/ontologies/fss.owl#Knives> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Knowledge
+<http://www.amrita.edu/ontologies/fss.owl#Knowledge> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#LIFO
+<http://www.amrita.edu/ontologies/fss.owl#LIFO> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                rdfs:comment "Last-In First-Out (LIFO) is an inventory valuation and rotation technique where the newest stock is used first." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#LabourLaws
+<http://www.amrita.edu/ontologies/fss.owl#LabourLaws> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knowledge> ;
+                                                      rdfs:label "Labour Laws" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Lactometer
+<http://www.amrita.edu/ontologies/fss.owl#Lactometer> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                      rdfs:comment "an instrument used to measure the specific gravity of milk, which helps assess its purity and detect adulteration." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Ladle
+<http://www.amrita.edu/ontologies/fss.owl#Ladle> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Landfills
+<http://www.amrita.edu/ontologies/fss.owl#Landfills> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Method> ;
+                                                     rdfs:comment "Landfills are sites where waste is buried, but overuse can lead to pollution and environmental problems." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#LargeFork
+<http://www.amrita.edu/ontologies/fss.owl#LargeFork> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#LightDuty
+<http://www.amrita.edu/ontologies/fss.owl#LightDuty> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#EquipmentType> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Liquid
+<http://www.amrita.edu/ontologies/fss.owl#Liquid> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#States> ;
+                                                  rdfs:comment "Liquid food are easy to consume, with a free flowing consistency." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Logistics
+<http://www.amrita.edu/ontologies/fss.owl#Logistics> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Departments> ;
+                                                     rdfs:comment "Covers the planning and coordination of supply chain, transportation, and resource distribution within the institution to ensure timely availability of food, equipment, and materials." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Maintanence
+<http://www.amrita.edu/ontologies/fss.owl#Maintanence> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                       rdfs:comment "The routine and corrective upkeep procedures essential to ensure proper functioning, hygiene, and safety of food service equipment." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MandolineSlicer
+<http://www.amrita.edu/ontologies/fss.owl#MandolineSlicer> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                           rdfs:comment "A precision cutting tool equipped with adjustable blades for slicing fruits and vegetables into uniform thicknesses." ;
+                                                           rdfs:label "Mandoline Slicer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Marketing
+<http://www.amrita.edu/ontologies/fss.owl#Marketing> rdf:type owl:Class ;
+                                                     rdfs:comment "The strategic and operational activities undertaken to promote institutional food services, build customer satisfaction, and ensure financial sustainability. It encompasses market research, pricing, promotion, and service evaluation that align institutional goals with consumer needs." ;
+                                                     rdfs:seeAlso "https://dbpedia.org/page/Marketing" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MasalaPackets
+<http://www.amrita.edu/ontologies/fss.owl#MasalaPackets> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MeasuringCup
+<http://www.amrita.edu/ontologies/fss.owl#MeasuringCup> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MeatTenderizer
+<http://www.amrita.edu/ontologies/fss.owl#MeatTenderizer> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                          rdfs:label "Meat Tenderizer" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MediumDuty
+<http://www.amrita.edu/ontologies/fss.owl#MediumDuty> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#EquipmentType> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MenuPlanning
+<http://www.amrita.edu/ontologies/fss.owl#MenuPlanning> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                        rdfs:comment "The systematic process of selecting, designing, and scheduling meals to meet nutritional, financial, operational, and consumer satisfaction goals within institutional food service systems." ;
+                                                        rdfs:label "Menu Planning" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Method
+<http://www.amrita.edu/ontologies/fss.owl#Method> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#WasteManagement> ;
+                                                  rdfs:comment "Defines the various methods of waste management used in an institutional food service setting." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MicrowaveCooking
+<http://www.amrita.edu/ontologies/fss.owl#MicrowaveCooking> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> ;
+                                                            rdfs:label "Microwave Cooking" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MilkCreamSeparator
+<http://www.amrita.edu/ontologies/fss.owl#MilkCreamSeparator> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                              rdfs:label "Milk Cream Separator" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MilkPackets
+<http://www.amrita.edu/ontologies/fss.owl#MilkPackets> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MixingBowl
+<http://www.amrita.edu/ontologies/fss.owl#MixingBowl> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                      rdfs:label "Mixing Bowl" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ModeofOperation
+<http://www.amrita.edu/ontologies/fss.owl#ModeofOperation> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                           rdfs:comment "The functional configuration or sourcing mode through which food service equipment operates. It helps classify equipment based on energy or supply source." ;
+                                                           rdfs:label "Mode of Operations" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MoistHeat
+<http://www.amrita.edu/ontologies/fss.owl#MoistHeat> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Production> ;
+                                                     rdfs:comment "cooking methods that use water or steam as the primary medium for heat transfer. Moist heat techniques, including boiling, simmering, poaching, blanching, and steaming, ensure uniform cooking, retention of moisture for large-scale preparation of vegetables, meats, and cereals." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MortarAndPestle
+<http://www.amrita.edu/ontologies/fss.owl#MortarAndPestle> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                           rdfs:label "Mortar and Pestle" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Mouthfeel
+<http://www.amrita.edu/ontologies/fss.owl#Mouthfeel> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Rheological> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MultiSourcedOperation
+<http://www.amrita.edu/ontologies/fss.owl#MultiSourcedOperation> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#ModeofOperation> ;
+                                                                 rdfs:comment "Equipment that can be alternatively powered or supplied from several independent sources, providing flexibility during service operations." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#MuttonBones
+<http://www.amrita.edu/ontologies/fss.owl#MuttonBones> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Napkins
+<http://www.amrita.edu/ontologies/fss.owl#Napkins> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#NegotiatedBuying
+<http://www.amrita.edu/ontologies/fss.owl#NegotiatedBuying> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                            rdfs:comment "The purchasing method that focuses on the negotiation between the buyer and supplier, mainly regarding the pricing and the quantity." ;
+                                                            rdfs:label "Negotiated Buying" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable
+<http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> ;
+                                                            rdfs:comment "Non-biodegradable waste cannot decompose easily and includes materials like plastic wrappers and metal cans." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Number
+<http://www.amrita.edu/ontologies/fss.owl#Number> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quantity> ;
+                                                  rdfs:comment "Enumeration of the materials required for production and service as well as the produced food, expected number of people to be served." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Nutritional
+<http://www.amrita.edu/ontologies/fss.owl#Nutritional> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Occasional
+<http://www.amrita.edu/ontologies/fss.owl#Occasional> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                      rdfs:comment "Prepared for specific occasions like holidays, celebrations, or institutional events." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OilPackets
+<http://www.amrita.edu/ontologies/fss.owl#OilPackets> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OnRepairMaintanence
+<http://www.amrita.edu/ontologies/fss.owl#OnRepairMaintanence> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Maintanence> ;
+                                                               rdfs:comment "More detailed checks or servicing scheduled weekly to prevent mechanical faults and ensure hygiene." ;
+                                                               rdfs:label "On Repair Maintanence" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OnlinePurchase
+<http://www.amrita.edu/ontologies/fss.owl#OnlinePurchase> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                          rdfs:comment "The process where the buyer can directly place an order and purchase the goods from a seller without interaction or an intermediary service through an online platform." ;
+                                                          rdfs:label "Online Purchase" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OpenMarketBuying
+<http://www.amrita.edu/ontologies/fss.owl#OpenMarketBuying> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                            rdfs:comment "The buyer accepts the quotation from the suppliers for the necessary items required in the food service setting, considering the specifications." ;
+                                                            rdfs:label "Open Market Buying" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OrderofUse
+<http://www.amrita.edu/ontologies/fss.owl#OrderofUse> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> ;
+                                                      rdfs:comment "The stage of food preparation or service where specific equipment is utilized." ;
+                                                      rdfs:label "Order of Use" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Organic
+<http://www.amrita.edu/ontologies/fss.owl#Organic> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> ;
+                                                   rdfs:comment "Organic can be from living material sources such as Plant, animal." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#OverallAcceptability
+<http://www.amrita.edu/ontologies/fss.owl#OverallAcceptability> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PETBottles
+<http://www.amrita.edu/ontologies/fss.owl#PETBottles> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Palatability
+<http://www.amrita.edu/ontologies/fss.owl#Palatability> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ParStockMethod
+<http://www.amrita.edu/ontologies/fss.owl#ParStockMethod> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                          rdfs:comment "Maintains a fixed level of inventory." ;
+                                                          rdfs:label "Par Stock Method" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Peeler
+<http://www.amrita.edu/ontologies/fss.owl#Peeler> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Peeling
+<http://www.amrita.edu/ontologies/fss.owl#Peeling> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PerpetualInventorySystem
+<http://www.amrita.edu/ontologies/fss.owl#PerpetualInventorySystem> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                                    rdfs:comment "Tracks inventory continuously in real-time." ;
+                                                                    rdfs:label "Perpetual Inventory System" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement
+<http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement> rdf:type owl:Class ;
+                                                               rdfs:comment "Personal management denotes to the process of managing people in an organization, in a manner that they can attain the goals of the establishment they are working. The essence of personnel management is to establish administrative, organizational, managerial, sociopsychological, intellectual, informational, and legal relations between the subject (manager) and the object (staff) of the food service establishment." ;
+                                                               rdfs:label "Personnel Management" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Physical
+<http://www.amrita.edu/ontologies/fss.owl#Physical> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodContaminants> ;
+                                                    rdfs:comment "Physical contaminants include any inedible materials that are visible to the naked eye, present in the food, like glass pieces." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity
+<http://www.amrita.edu/ontologies/fss.owl#PhysicalEntity> rdf:type owl:Class ;
+                                                          rdfs:comment "In this ontology, rather than directly introducing the concept of equipment, it was brought out through the word physical entity for clarity." ;
+                                                          rdfs:label "Physical Entity" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PhysicalInventoryMethod
+<http://www.amrita.edu/ontologies/fss.owl#PhysicalInventoryMethod> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#InventoryManagement> ;
+                                                                   rdfs:comment "Involves periodic manual counting." ;
+                                                                   rdfs:label "Physical Inventory Method" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Physiochemical
+<http://www.amrita.edu/ontologies/fss.owl#Physiochemical> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Placemats
+<http://www.amrita.edu/ontologies/fss.owl#Placemats> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PlasticSacks
+<http://www.amrita.edu/ontologies/fss.owl#PlasticSacks> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#NonBiodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Plates
+<http://www.amrita.edu/ontologies/fss.owl#Plates> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Poaching
+<http://www.amrita.edu/ontologies/fss.owl#Poaching> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PolishedIndustrialNoodlesExtruder
+<http://www.amrita.edu/ontologies/fss.owl#PolishedIndustrialNoodlesExtruder> rdf:type owl:Class ;
+                                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                             rdfs:label "Polished Industrial Noodles Extruder" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PotatoMasher
+<http://www.amrita.edu/ontologies/fss.owl#PotatoMasher> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                        rdfs:label "Potato Masher" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Pre-PlatedMeals
+<http://www.amrita.edu/ontologies/fss.owl#Pre-PlatedMeals> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                           rdfs:comment "Meals are portioned and plated in the kitchen before being served." ;
+                                                           rdfs:label "Pre-Plated Meals" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Pre-Preparation
+<http://www.amrita.edu/ontologies/fss.owl#Pre-Preparation> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#OrderofUse> ;
+                                                           rdfs:comment "Used before cooking to wash, cut, peel, or portion raw ingredients." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Pre-Production
+<http://www.amrita.edu/ontologies/fss.owl#Pre-Production> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodProductionTechnique> ;
+                                                          rdfs:comment "activities carried out prior to cooking or final food preparation, including cleaning, peeling, cutting, weighing and other preliminary processes that prepare raw ingredients for production." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PressureCooking
+<http://www.amrita.edu/ontologies/fss.owl#PressureCooking> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> ;
+                                                           rdfs:label "Pressure Cooking" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Production
+<http://www.amrita.edu/ontologies/fss.owl#Production> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodProductionTechnique> ;
+                                                      rdfs:comment "The main food preparation and cooking processes that transform pre-processed raw ingredients into finished dishes, it includes cooking methods such as dry heat, moist heat, and combination techniques." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#PurchaseDefect
+<http://www.amrita.edu/ontologies/fss.owl#PurchaseDefect> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> ;
+                                                          rdfs:comment "Risks associated with the procurement of unsafe or substandard raw materials." ;
+                                                          rdfs:label "Purchase Defect" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Quality
+<http://www.amrita.edu/ontologies/fss.owl#Quality> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Characteristics> ;
+                                                   rdfs:comment "Quality refers to the degree of excellence that is to be accepted by the consumer. The components under quality are important parameters that give a proper description of  the food item." ;
+                                                   rdfs:seeAlso "https://dbpedia.org/page/Food_quality" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Quantity
+<http://www.amrita.edu/ontologies/fss.owl#Quantity> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Characteristics> ;
+                                                    rdfs:comment "Quantifying the food items in the establishment is necessary to have a proper forecasting and estimating the amount of food being purchased, produced, and served." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ReadyPreparedFoods
+<http://www.amrita.edu/ontologies/fss.owl#ReadyPreparedFoods> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                              rdfs:comment "Individual cooked meals or food items that are sealed and then frozen, chilled and stored for later use." ;
+                                                              rdfs:label "Ready Prepared Foods" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Recruitment
+<http://www.amrita.edu/ontologies/fss.owl#Recruitment> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#StaffEmployment> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Recycling
+<http://www.amrita.edu/ontologies/fss.owl#Recycling> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Method> ;
+                                                     rdfs:comment "Recycling is the process of converting nonbiodegradable items like plastic, glass, and metal into new products, helping to reduce waste and save resources." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#RetailBuying
+<http://www.amrita.edu/ontologies/fss.owl#RetailBuying> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                        rdfs:comment "Purchasing food materials, equipment, and other supplies from external vendors or retail markets." ;
+                                                        rdfs:label "Retail Buying" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Rheological
+<http://www.amrita.edu/ontologies/fss.owl#Rheological> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> ;
+                                                       rdfs:seeAlso "https://dbpedia.org/page/Food_rheology" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Roasting
+<http://www.amrita.edu/ontologies/fss.owl#Roasting> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#RoastingPan
+<http://www.amrita.edu/ontologies/fss.owl#RoastingPan> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                       rdfs:label "Roasting Pan" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#RollingPin
+<http://www.amrita.edu/ontologies/fss.owl#RollingPin> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Safety
+<http://www.amrita.edu/ontologies/fss.owl#Safety> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SafetyRegulations
+<http://www.amrita.edu/ontologies/fss.owl#SafetyRegulations> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knowledge> ;
+                                                             rdfs:label "Safety Regulations" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SaltAndPepperDispenser
+<http://www.amrita.edu/ontologies/fss.owl#SaltAndPepperDispenser> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                                  rdfs:label "Salt and Pepper Dispenser" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SatelliteKitchen
+<http://www.amrita.edu/ontologies/fss.owl#SatelliteKitchen> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                            rdfs:comment "Involves preparation in a central kitchen and delivery to remote or secondary units." ;
+                                                            rdfs:label "Satellite Kitchen" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Sauteing
+<http://www.amrita.edu/ontologies/fss.owl#Sauteing> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Scraper
+<http://www.amrita.edu/ontologies/fss.owl#Scraper> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SelfService
+<http://www.amrita.edu/ontologies/fss.owl#SelfService> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                       rdfs:comment "Involves consumers serving themselves from pre-prepared or displayed food options." ;
+                                                       rdfs:label "Self Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Semisolid
+<http://www.amrita.edu/ontologies/fss.owl#Semisolid> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#States> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Sensory
+<http://www.amrita.edu/ontologies/fss.owl#Sensory> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Service
+<http://www.amrita.edu/ontologies/fss.owl#Service> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#OrderofUse> ;
+                                                   rdfs:comment "Used after cooking for holding, displaying, or serving food while maintaining temperature and safety." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ServiceFork
+<http://www.amrita.edu/ontologies/fss.owl#ServiceFork> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ServingBowls
+<http://www.amrita.edu/ontologies/fss.owl#ServingBowls> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                        rdfs:label "Serving Bowls" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#ServingVessels
+<http://www.amrita.edu/ontologies/fss.owl#ServingVessels> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                          rdfs:label "Serving Vessels" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Shelflife
+<http://www.amrita.edu/ontologies/fss.owl#Shelflife> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quality> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Simmering
+<http://www.amrita.edu/ontologies/fss.owl#Simmering> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SingleSourcedOperation
+<http://www.amrita.edu/ontologies/fss.owl#SingleSourcedOperation> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#ModeofOperation> ;
+                                                                  rdfs:comment "Equipment dependent on one primary energy or material source." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SingleUse
+<http://www.amrita.edu/ontologies/fss.owl#SingleUse> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                     rdfs:comment "Designed for one-time use." ;
+                                                     rdfs:label "Single Use" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Size
+<http://www.amrita.edu/ontologies/fss.owl#Size> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quantity> ;
+                                                rdfs:comment "Proper standardization of the size is required to ensure proper forcasting in the establishment." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Skills
+<http://www.amrita.edu/ontologies/fss.owl#Skills> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#CapacityBuilding> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SmallFork
+<http://www.amrita.edu/ontologies/fss.owl#SmallFork> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Fork> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SmallOrderMethods
+<http://www.amrita.edu/ontologies/fss.owl#SmallOrderMethods> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                             rdfs:comment "Implemented for commodities that require non-recurring purchases and that involve very little money." ;
+                                                             rdfs:label "Small Order Methods" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Smallknife
+<http://www.amrita.edu/ontologies/fss.owl#Smallknife> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knives> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Soaking
+<http://www.amrita.edu/ontologies/fss.owl#Soaking> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Solid
+<http://www.amrita.edu/ontologies/fss.owl#Solid> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#States> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Sorting
+<http://www.amrita.edu/ontologies/fss.owl#Sorting> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SoupSpoon
+<http://www.amrita.edu/ontologies/fss.owl#SoupSpoon> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness
+<http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> rdf:type owl:Class ;
+                                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodSafety> ;
+                                                                     rdfs:comment "The primary origins of foodborne diseases in institutional food service. It includes biological, chemical, and physical factors introduced during food production, storage, or handling that can result in illness among consumers." ;
+                                                                     rdfs:label "Sources of Food Borne Illness" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SousVide
+<http://www.amrita.edu/ontologies/fss.owl#SousVide> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                    rdfs:comment "Sous Vide means ‘under vacuum'. This cooking technique involves the production of food in vacuum sealed pouches and heated at low temperatures for a long time." ;
+                                                    rdfs:label "Sous Vide" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SpecialOccasions
+<http://www.amrita.edu/ontologies/fss.owl#SpecialOccasions> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                            rdfs:comment "Refers to food service systems designed for events or celebrations, such as institutional functions, festivals, or themed days." ;
+                                                            rdfs:label "Special Occasions" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SpiderStrainerSkimmerLadle
+<http://www.amrita.edu/ontologies/fss.owl#SpiderStrainerSkimmerLadle> rdf:type owl:Class ;
+                                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                                      rdfs:label "Spider Strainer Skimmer Ladle" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Spoon
+<http://www.amrita.edu/ontologies/fss.owl#Spoon> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#StaffEmployment
+<http://www.amrita.edu/ontologies/fss.owl#StaffEmployment> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement> ;
+                                                           rdfs:comment "The processes related to hiring, assigning, and retaining food service personnel. It includes aspects such as recruitment, role designation, contract types, employment conditions, and job classifications necessary for maintaining an effective workforce within institutional settings." ;
+                                                           rdfs:label "Staff Employment" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#StaffTraining
+<http://www.amrita.edu/ontologies/fss.owl#StaffTraining> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement> ;
+                                                         rdfs:comment "The structured educational and skill development activities designed to enhance staff competence in food safety, hygiene practices, technical operations, and regulatory compliance. Ongoing training is essential for minimizing food safety risks, maintaining service standards, and meeting institutional and legal requirements." ;
+                                                         rdfs:label "Staff Training" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#StainlessSteelCommercialDosaPlate
+<http://www.amrita.edu/ontologies/fss.owl#StainlessSteelCommercialDosaPlate> rdf:type owl:Class ;
+                                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                             rdfs:label "Stainless Steel Commercial Dosa Plate" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#States
+<http://www.amrita.edu/ontologies/fss.owl#States> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Characteristics> ;
+                                                  rdfs:comment """The food form depends on the properties of texture. The food texture can be in
+the form of solid, liquid, or semi-solid.""" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SteakKnife
+<http://www.amrita.edu/ontologies/fss.owl#SteakKnife> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Knives> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Steaming
+<http://www.amrita.edu/ontologies/fss.owl#Steaming> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Stewing
+<http://www.amrita.edu/ontologies/fss.owl#Stewing> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MoistHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#StocklessPurchase
+<http://www.amrita.edu/ontologies/fss.owl#StocklessPurchase> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                             rdfs:comment "The supplier keeps the stock of goods rather than the buyer, so the inventory is managed by the supplier." ;
+                                                             rdfs:label "Stockless Purchase" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#StorageFacility
+<http://www.amrita.edu/ontologies/fss.owl#StorageFacility> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodManagement> ;
+                                                           rdfs:label "Storage Facility" ;
+                                                           rdfs:seeAlso "https://dbpedia.org/page/Food_storage" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Strainer
+<http://www.amrita.edu/ontologies/fss.owl#Strainer> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#SundaeSpoon
+<http://www.amrita.edu/ontologies/fss.owl#SundaeSpoon> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TableCloth
+<http://www.amrita.edu/ontologies/fss.owl#TableCloth> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                      rdfs:label "Table Cloth" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Tabledhôte
+<http://www.amrita.edu/ontologies/fss.owl#Tabledhôte> rdf:type owl:Class ;
+                                                      rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Types> ;
+                                                      rdfs:comment "Table d’Hôte originates from French, meaning “host’s table'. A fixed menu with limited courses offered at a set price." ;
+                                                      rdfs:label "Table d’Hôte" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Taste
+<http://www.amrita.edu/ontologies/fss.owl#Taste> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TeaSpoon
+<http://www.amrita.edu/ontologies/fss.owl#TeaSpoon> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Spoon> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TeaWaste
+<http://www.amrita.edu/ontologies/fss.owl#TeaWaste> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TemperatureDefect
+<http://www.amrita.edu/ontologies/fss.owl#TemperatureDefect> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#SourcesofFoodBorneIllness> ;
+                                                             rdfs:comment "The safety hazards caused by storing, cooking, or holding food at inappropriate temperatures." ;
+                                                             rdfs:label "Temperature Defect" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Texture
+<http://www.amrita.edu/ontologies/fss.owl#Texture> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Sensory> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Tissues
+<http://www.amrita.edu/ontologies/fss.owl#Tissues> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Toasting
+<http://www.amrita.edu/ontologies/fss.owl#Toasting> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#DryHeat> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Tongs
+<http://www.amrita.edu/ontologies/fss.owl#Tongs> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Tray
+<http://www.amrita.edu/ontologies/fss.owl#Tray> rdf:type owl:Class ;
+                                                rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Trolley
+<http://www.amrita.edu/ontologies/fss.owl#Trolley> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TrolleyService
+<http://www.amrita.edu/ontologies/fss.owl#TrolleyService> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodDelivery> ;
+                                                          rdfs:comment "Meals are transported and served directly from a trolley at service points (e.g., hospital wards, banquet halls)." ;
+                                                          rdfs:label "Trolley Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Tumblers
+<http://www.amrita.edu/ontologies/fss.owl#Tumblers> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Types
+<http://www.amrita.edu/ontologies/fss.owl#Types> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#MenuPlanning> ;
+                                                 rdfs:comment "Defines the type of menus." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#TypesofWaste
+<http://www.amrita.edu/ontologies/fss.owl#TypesofWaste> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#WasteManagement> ;
+                                                        rdfs:label "Types of Waste" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#UsedClothFabrics
+<http://www.amrita.edu/ontologies/fss.owl#UsedClothFabrics> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#VegetableCuttingMachine
+<http://www.amrita.edu/ontologies/fss.owl#VegetableCuttingMachine> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Equipments> ;
+                                                                   rdfs:label "Vegetable Cutting Machine" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#VegetablePeel
+<http://www.amrita.edu/ontologies/fss.owl#VegetablePeel> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Biodegradable> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Vending
+<http://www.amrita.edu/ontologies/fss.owl#Vending> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodproductionType> ;
+                                                   rdfs:comment "The automated machines that can be used to dispatch food products such as beverages, snacks and confectionaries." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#VendingService
+<http://www.amrita.edu/ontologies/fss.owl#VendingService> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                          rdfs:comment "Automated food service where pre-packaged items are dispensed through vending machines, enabling 24-hour or unattended service." ;
+                                                          rdfs:label "Vending Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Volume
+<http://www.amrita.edu/ontologies/fss.owl#Volume> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Quantity> ;
+                                                  rdfs:comment "The accuracy in portion control can be determined by the volume." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WaiterService
+<http://www.amrita.edu/ontologies/fss.owl#WaiterService> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodService> ;
+                                                         rdfs:comment "Traditional system where service personnel (waiters) serve food directly to customers at the table." ;
+                                                         rdfs:label "Waiter Service" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Washing
+<http://www.amrita.edu/ontologies/fss.owl#Washing> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WasteBins
+<http://www.amrita.edu/ontologies/fss.owl#WasteBins> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WasteManagement
+<http://www.amrita.edu/ontologies/fss.owl#WasteManagement> rdf:type owl:Class ;
+                                                           rdfs:comment "An essential part of running any institutional food service, such as those in schools, hospitals, or large cafeterias. Every day, these places produce large amounts of waste from food preparation, serving, and cleaning activities. If not handled properly, the waste can lead to health hazards, pollution, and environmental damage." ;
+                                                           rdfs:label "Waste Management" ;
+                                                           rdfs:seeAlso "https://dbpedia.org/page/Waste_management" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WaterDispenser
+<http://www.amrita.edu/ontologies/fss.owl#WaterDispenser> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                          rdfs:label "Water Dispenser" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WeeklyMaintanence
+<http://www.amrita.edu/ontologies/fss.owl#WeeklyMaintanence> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Maintanence> ;
+                                                             rdfs:comment "Corrective maintenance undertaken when equipment malfunctions or fails during operation." ;
+                                                             rdfs:label "Weekly Maintainence" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Weighing
+<http://www.amrita.edu/ontologies/fss.owl#Weighing> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#Pre-Production> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WholesaleBuying
+<http://www.amrita.edu/ontologies/fss.owl#WholesaleBuying> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodPurchase> ;
+                                                           rdfs:comment "A contract is being signed between the buyer and the wholesaler promising the purchase of goods for a specific period, defining the quantities and the regular time intervals." ;
+                                                           rdfs:label "Wholesale Buying" .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#WireWhip
+<http://www.amrita.edu/ontologies/fss.owl#WireWhip> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Wok
+<http://www.amrita.edu/ontologies/fss.owl#Wok> rdf:type owl:Class ;
+                                               rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                               rdfs:comment "A versatile, round-bottomed cooking vessel traditionally used for stir-frying, sautéing, and deep-frying." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#Zester
+<http://www.amrita.edu/ontologies/fss.owl#Zester> rdf:type owl:Class ;
+                                                  rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#KitchenEssentials> ;
+                                                  rdfs:comment "A handheld tool used to scrape or grate the outer peel (zest) of citrus fruits." .
+
+
+###  http://www.amrita.edu/ontologies/fss.owl#FoodStandards&Regulation
+<http://www.amrita.edu/ontologies/fss.owl#FoodStandards&Regulation> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#FoodSafety> ;
+                                                                    rdfs:comment "standards, protocols, and legal frameworks that govern food safety within institutional food services. Major regulatory frameworks include the Food Safety and Standards Authority of India (FSSAI), Hazard Analysis and Critical Control Point (HACCP), and Codex Alimentarius standards. Quality assurance frameworks such as ISO 22000 provide additional compliance mechanisms through auditing and licensing." ;
+                                                                    rdfs:label "Food Standards & Regulation" .
+
+
+###  http://www.semanticweb.org/aswat/ontologies/2025/0/untitled-ontology-16#Employee
+:Employee rdf:type owl:Class ;
+          rdfs:subClassOf :Humanresource .
+
+
+###  http://www.semanticweb.org/aswat/ontologies/2025/0/untitled-ontology-16#Humanresource
+:Humanresource rdf:type owl:Class ;
+               rdfs:subClassOf <http://www.amrita.edu/ontologies/fss.owl#PersonnelManagement> ;
+               rdfs:label "Human Resource" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
